@@ -12,4 +12,9 @@
         <item value="EA827BB79F9F4B30723A3988D1159624BA856EEAD7B330B819EE04AFE313A14D:com.pocketgeek.xfinity.android"/>
         <item value="EC538B41E6A8A5A2F0CEF0F4B4F026AB9D176F969A2DEC0830E10AED63869E9D:com.pocketgeek.xfinity.android"/>
     </string-array>
+    <boolean name="satellite_entitlement_supported_bool" value="true" />
+    <string name="imsserviceentitlement.entitlement_server_url_string">https://ts43.eas3.msg.t-mobile.com/google?</string>
+    <string name="satellite_information_redirect_url_string">https://www.t-mobile.com/satellitecoverage</string>
+    <boolean name="emergency_messaging_supported_bool" value="true" />
+    <string name="carrier_roaming_satellite_emergency_messaging_redirection_destination_string">911</string>
 </carrier_config>
